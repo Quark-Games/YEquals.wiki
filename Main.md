@@ -1,4 +1,4 @@
-** Welcome to the FunctionSimulator wiki! **
+Welcome to the Function Simulator wiki!
 
 ***
 
