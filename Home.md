@@ -12,16 +12,16 @@ However, it is completed with minimalist design and simple algorithms.
 ***
 
 # Shortcuts
-* ⌘ and Q - quit
-* ⌘ and M - minimise window
-* ⌘ and S - save screenshot
-* ⌘ and - (minus sign) - reduce scale (both x and y)
-* ⌘ and = (equal sign) - reduce scale (both x and y)
-* ⌘ and 0 - go back to default scale and origin
-* ⌘ and 9 - equalise the scale x and scale y
-* ⌘ and 8 - go back to origin
-* ⌘ and ⌫ (backspace) - remove function
-* ⌘ and N - add a new function
+* (⌘ or ^) and Q - quit
+* (⌘ or ^) and M - minimise window
+* (⌘ or ^) and S - save screenshot
+* (⌘ or ^) and - (minus sign) - reduce scale (both x and y)
+* (⌘ or ^) and = (equal sign) - reduce scale (both x and y)
+* (⌘ or ^) and 0 - go back to default scale and origin
+* (⌘ or ^) and 9 - equalise the scale x and scale y
+* (⌘ or ^) and 8 - go back to origin
+* (⌘ or ^) and ⌫ (backspace) - remove function
+* (⌘ or ^) and N - add a new function
 * ↵ (enter) - make function visible/invisible
 * up/down - switch from functions
 * left/right - move cursor in function editor
