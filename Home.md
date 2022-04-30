@@ -7,7 +7,9 @@ This function simulator is created by the QuarkGame organisation in 2018.
 The functionality is lessen than Desmos or Grapher on Mac.
 However, it is completed with minimalist design and simple algorithms.
 
-[QuarkGame official website](https://jiziao6.wixsite.com/quarkgame)
+[(New) QuarkGame official website](https://quark-games.github.io/)
+
+[(Old) QuarkGame official website](https://jiziao6.wixsite.com/quarkgame)
 
 ***
 
